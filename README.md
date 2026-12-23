@@ -1,7 +1,6 @@
-
 # Smart God mode
 A BONELAB God Mode mod designed to be as easy to use and have somewhat proper security toward using it on Fusion.
-
+https://thunderstore.io/c/bonelab/p/yTornado/SmartGodMode/
 
 ## Functions
 - A **toggleable** god mode that actually **works in Fusion!**
